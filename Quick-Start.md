@@ -24,7 +24,7 @@ You can also use `/poi setActivation \<name of poi\> ; \<message\>` to set the a
 > Example: `/poi setActivation Magic Altar ; Strange magic is now filling your body...`
 
 ***
-# Show a the list of POI
+# Show the list of POI
 
 For opening the list of POI, use `/poi book`.  
 The list show POI by using their descriptions (or show _No Description (Name_of_POI) is the poi have no description defined)_  
