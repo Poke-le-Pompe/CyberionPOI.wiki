@@ -21,7 +21,7 @@ Set the description of a POI. The description is displayed in the book that list
 ## SetActivation
 Set the activation message of a POI. This message is send to the player in chat when he found a POI. 
 
-**Usage:** `/poi setActivatin <name_of_poi> ; <message>`
+**Usage:** `/poi setActivation <name_of_poi> ; <message>`
 
 ## List
 List all POI.  
