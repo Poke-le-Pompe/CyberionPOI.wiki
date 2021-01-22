@@ -22,3 +22,11 @@ You can use `/poi setDesc \<name of poi\> ; \<description\>` to set the descript
 &NewLine;  
 You can also use `/poi setActivation \<name of poi\> ; \<message\>` to set the activation message of your POI. This message is send to players when they click the POI for the first time.  
 > Example: `/poi setActivation Magic Altar ; Strange magic is now filling your body...`
+
+***
+# Show a the list of POI
+
+For opening the list of POI, use `/poi book`.  
+The list show POI by using their descriptions (or show _No Description (Name_of_POI) is the poi have no description defined)_  
+A cross in front of a description means that you have not visited this POI.  
+A checkmark means that you have already clicked on this POI.  
