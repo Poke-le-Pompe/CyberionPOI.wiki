@@ -4,9 +4,9 @@
 
 ### Table of Content
 * [Quick Start](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start)
-  *[Main Features](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start)
-  *[Create a Point of Interest](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start#Create-a-point-of-interest)
-  *[Show the list of POI](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start)
+  * [Main Features](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start#Main-features)
+  * [Create a Point of Interest](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start#Create-a-point-of-interest)
+  * [Show the list of POI](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Quick-Start#Show-the-list-of-POI)
 * [Commands](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Commands)
   * [Set](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Commands#Set)
   * [Remove](https://github.com/Poke-le-Pompe/CyberionPOI/wiki/Commands#Remove)
