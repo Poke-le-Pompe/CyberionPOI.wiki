@@ -11,9 +11,14 @@ To create a new point of interest, simply use the command `/poi set <name>`.
 > Example: `/poi set Magic Altar`  
 
 After sending the command, right click on the block that you want to set as a POI, and voilà !
-  
+
+&NewLine;
+&NewLine;  
 You can use `/poi setDesc \<name of poi\> ; \<description\>` to set the description of your POI. This description will be displayed in the POI List Book.  
-> Example: `/poi setDesc Magic Altar ; A mysterious altar in the forest`  
-  
+> Example: `/poi setDesc Magic Altar ; A mysterious altar in the forest`
+
+
+&NewLine;
+&NewLine;
 You can also use `/poi setActivation \<name of poi\> ; \<message\>` to set the activation message of your POI. This message is send to players when they click the POI for the first time.  
 > Example: `/poi setActivation Magic Altar ; Strange magic is now filling your body...`
