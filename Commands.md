@@ -36,6 +36,7 @@ Open the book listing all the POI (with a checkmark on the ones that you have fo
 ## ToggleBookItem
 Toggle the "List of POI" book in players inventories.  
 If activated, the book will automatically gived to all players, and cannot be deleted or moved from the inventory.  
+
 **Usage:** `/poi toggleBookItem`
 
 ## Reload
