@@ -8,6 +8,21 @@ Remove a POI.
 
 **Usage:** `/poi remove <name_of_poi>`
 
+## Info
+Show all the data about a POI.  
+
+**Usage:** `/poi info <name_of_poi>`
+
+## SetDesc
+Set the description of a POI. The description is displayed in the book that lists POI to give hints to players. 
+
+**Usage:** `/poi setDesc <name_of_poi> ; <description>`
+
+## SetActivation
+Set the activation message of a POI. This message is send to the player in chat when he found a POI. 
+
+**Usage:** `/poi setActivatin <name_of_poi> ; <message>`
+
 ## List
 List all POI.  
 
@@ -18,12 +33,12 @@ Open the book listing all the POI (with a checkmark on the ones that you have fo
 
 **Usage:** `/poi book`
 
-## ToggleBook
+## ToggleBookItem
 Toggle the "List of POI" book in players inventories.  
-
-**Usage:** `/poi toggleBook`
+If activated, the book will automatically gived to all players, and cannot be deleted or moved from the inventory.  
+**Usage:** `/poi toggleBookItem`
 
 ## Reload
-Reload the config.  
+Reload the configuration files.  
 
 **Usage:** `/poi reload`
