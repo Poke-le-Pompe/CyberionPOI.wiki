@@ -15,4 +15,4 @@ You can use `/poi setDesc \<name of poi\> ; \<description\>` to set the descript
 > Example: `/poi setDesc Magic Altar ; A mysterious altar in the forest`
 
 You can also use `/poi setActivation \<name of poi\> ; \<message\>` to set the activation message of your POI. This message is send to players when they click the POI for the first time.  
-> Example: `/poi setActivation Magic Altar ; Strange magic is now filling your body... You shouldn't have touche that !`
+> Example: `/poi setActivation Magic Altar ; Strange magic is now filling your body...`
