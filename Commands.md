@@ -9,7 +9,7 @@ Remove a POI.
 **Usage:** `/poi remove <name_of_poi>`
 
 ## Info
-Show all the data about a POI.  
+Show all the data about a POI in chat.  
 
 **Usage:** `/poi info <name_of_poi>`
 
@@ -24,7 +24,7 @@ Set the activation message of a POI. This message is send to the player in chat 
 **Usage:** `/poi setActivation <name_of_poi> ; <message>`
 
 ## List
-List all POI.  
+Show a list of all POI in chat.  
 
 **Usage:** `/poi list`
 
