@@ -11,6 +11,7 @@ To create a new point of interest, simply use the command `/poi set <name>`.
 > Example: `/poi set Magic Altar`  
 
 After sending the command, right click on the block that you want to set as a POI, and voilà !
+You should see an hologram above the block you just clicked.
 
 &NewLine;
 &NewLine;  
