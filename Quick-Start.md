@@ -27,6 +27,6 @@ You can also use `/poi setActivation \<name of poi\> ; \<message\>` to set the a
 # Show the list of POI
 
 For opening the list of POI, use `/poi book`.  
-The list show POI by using their descriptions (or show _No Description (Name_of_POI) is the poi have no description defined)_  
+The list is displayed in a book interface. The list display POI by using their description (or show their name if no description is set)  
 A cross in front of a description means that you have not visited this POI.  
 A checkmark means that you have already clicked on this POI.  
